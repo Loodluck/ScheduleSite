@@ -1,7 +1,9 @@
 * {
     border-width: 0.4vh;
-    font-family: "Huninn", sans-serif;
     font-size: calc((40vh)/20);
+    font-family: "Dongle", sans-serif;
+    font-weight: 400;
+    font-style: normal;
 }
 
 body {
@@ -82,27 +84,218 @@ body {
 .linkbar {
     background-color: #FCF6F6;
     height: calc((15vh * 0.39) - 1.5vh);
-    width: calc((15vh) - 1.5vh);
+    width: fit-content;
     margin: auto 0 auto 1vh;
     border-style: solid;
     border-color: #3D1B29;
     border-radius: 30vh;
-    line-height: calc((15vh * 0.39) - 1.5vh);;
+    line-height: calc((15vh * 0.39) - 1.5vh);
+    display: flex;
 }
 
-#twitterLogo {
-    height: calc((15vh * 0.39) - 1.5vh);
-    width: calc((15vh * 0.39) - 1.5vh);
+.linkbar a {
+    color: inherit;
+    text-decoration: none;
+    padding-top: 0.05vh;
+    margin-right: 1.5vh;
+}
+
+.logo {
+    height: calc((40vh)/20);
+    width: calc((40vh)/20);
+    justify-self: center;
+    margin-top: 1.1vh;
+    margin-left: 1.2vh;
+    margin-right: 0.6vh;
 }
 
 main {
-    background-color: #FEDEEB;
+    background: #FFE6EF;
+    background: linear-gradient(180deg, #FFE6EF 0%, #FEB7D5 100%);
     width: calc(100vw - 10vh);
-    height: 84vh;
+    height: calc(70vh + (15vh * 0.4));
     box-sizing: border-box;
     position: absolute;
     border-style: solid;
-    border-radius: 3vh;
-    top: 11vh;
+    border-radius: 0vh 0vh 3vh 3vh;
+    top: calc(13.5vh + (15vh * 0.4));
     left: 5vh;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+    gap: 5vh;
+    padding: 3vh;
 } 
+
+.dots {
+    position: fixed;
+    width: calc(100vw - 10.4vh);
+    height: calc(69vh + (15vh * 0.4));
+    border-radius: 0vh 0vh 3vh 3vh;
+    top: calc(13.5vh + (15vh * 0.4));
+    left: 5vh;
+    background-image: url(src/dot.svg);
+    background-size: 2vh;
+}
+
+.container {
+    grid-column: span 2 / span 2;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 2vh;
+}
+
+.art { 
+    z-index:9999;
+    grid-column-start: 3;
+    border-style: solid;
+    border-color: #3D1B29;
+    background-image: url(src/walpapper_phone_nyx.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    outline: solid #FCF6F6 0.4vh;
+    border-radius: 3vh;
+}
+
+.week {
+    z-index:9999;
+    grid-column: span 2 / span 2;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.week span{
+    grid-column: span 3 / span 3;
+}
+
+#month {
+    grid-row: span 2 / span 2;
+    grid-row-start: 2;
+    border-style: solid;
+    border-color: #3D1B29;
+    background-color: #FCF6F6;
+    outline: solid #FCF6F6 0.4vh;
+    border-radius: 3vh;
+}
+
+.day {
+    z-index:9999;
+    border-style: solid;
+    border-color: #3D1B29;
+    background-color: #FCF6F6;
+    outline: solid #FCF6F6 0.4vh;
+    border-radius: 3vh;
+    background-image: url(src/star.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 17vh;
+    padding: 0 0 0 0.6vh;
+}
+
+.week .day {
+    background-image: none;
+}
+
+#firstD {
+    grid-row: span 2 / span 2;
+    grid-row-start: 2;
+}
+
+#lastD {
+    grid-row: span 2 / span 2;
+    grid-row-start: 2;
+}
+
+#mo {
+    grid-column: span 4 / span 4;
+    grid-column-start: 3;
+}
+
+#tu {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-row-start: 2;
+}
+
+#we {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 3;
+    grid-row-start: 2;
+}
+
+#th {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 5;
+    grid-row-start: 2;
+}
+
+#fr {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-row-start: 4;
+}
+
+#sa {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 3;
+    grid-row-start: 4;
+}
+
+#su {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 5;
+    grid-row-start: 4;
+}
+
+
+.bookmark {
+    position: relative;
+    margin-left: auto;
+    margin-right: 2.1vh;
+    margin-bottom: 1vh;
+    top: 0vh;
+    width: 4vh;
+    height: 4vh;
+    background-image: url(src/bookmark.svg);
+}
+
+.dayWatch {
+    border-radius: 999vh;
+    padding: 0.3vh;
+    display: flex;
+    position: absolute;
+    margin-left: 1vh;
+    margin-top: 1vh;
+    color: #FEB7D5;
+    background-color: #3D1B29;
+}
+
+
+.dayWatch span {
+    padding-left: 0.7vh;
+    padding-right: 0.7vh;
+    padding-top: 0.4vh;
+    font-size: 2.1vh;
+    margin: 0.2vh;
+    line-height: 1.3vh;
+}
+
+.dayEach {
+    padding-left: 0.7vh;
+    padding-right: 0.7vh;
+    padding-top: 0.5vh;
+    border-radius: 999vh;
+    font-size: 2vh;
+    color: #3D1B29;
+    background-color: #FEB7D5;
+    padding-top: 0.6vh;
+    line-height: 1.3vh;
+}

@@ -1,36 +1,215 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="Stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Huninn&family=Mozilla+Headline:wght@200..700&display=swap" rel="stylesheet">
-</head>
-<body>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>(●'◡'●) Nyxi Schedule</title>
+            <link rel="Stylesheet" href="styles.css">
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Huninn&family=Mozilla+Headline:wght@200..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dongle&family=Huninn&family=Mozilla+Headline:wght@200..700&display=swap" rel="stylesheet">
+        </head>
+    <body>
     
-    <div id="tab">
-        <h1>Schedule</h1>
-        <div id="closeButton"></div>
-    </div>
-    
-    <div id="browser">
-        <div id="leftArrow"></div>
-        <div id="rightArrow"></div>
-        <div id="reload"></div>
-        <div class="linkbar"><div id="twitchlogo"></div><span>/nyxi_exe</span></div>
-        <div class="linkbar"><div id="youtubelogo"></div><span>/nyxi_exe</span></div>
-        <div class="linkbar"><div id="twitterlogo"></div><span>/nyxi_exe</span></div>
-    </div>
+        <div id="tab">
+            <h1>SCHEDULE</h1>
+            <div id="closeButton"></div>
+        </div>
+        
+        <div id="browser">
+            <div id="leftArrow"></div>
+            <div id="rightArrow"></div>
+            <div id="reload"></div>
+            <div class="linkbar"><img class="logo" src="src/twitch-logo.svg"><a href="https://www.twitch.tv/nyxi_exe" target="_blank"><span>/nyxi_exe</span></a></div>
+            <div class="linkbar"><img class="logo" src="src/youtube-logo.svg"><a href="https://www.youtube.com/@Nyxi_exe" target="_blank"><span>/nyxi_exe</span></a></div>
+            <div class="linkbar"><img class="logo" src="src/x-logo.svg"><a href="https://x.com/nyxi_exe" target="_blank"><span>/nyxi_exe</span></a></div>
+        </div>
 
-    <main>
-        <div>kasaskn</div>
-        <div>kasaskn</div>
-        <div>kasaskn</div>
-        <div>kasaskn</div>
-        <div>kasaskn</div>
-    </main>
-</body>
+
+        <main>
+            <div class="dots"></div>
+            <div class="container">
+                <div class="week">
+                    <span class="weekOf">week of ...</span>
+                    <div id="month">NOV</div>
+                    <div class="day" id="firstD">23</div>
+                    <div class="day" id="lastD">29</div>
+                </div>
+
+
+                <div class="day" id="mo">
+                    <div class="dayWatch">
+                        <span>MON</span>
+                        <div class="dayEach">00</div>
+                    </div>
+                    <div class="bookmark"></div>
+                    <div class="game">
+                        <span>GAME</span>
+                    </div>
+                    <div class="dottedLine"></div>
+                    <div class="gameInfo">GAMEINFO GAMEINFO</div>
+                    <div class="time">
+                        <div class="tTime">
+                            <span></span>
+                            <div class="Timezone"></div>
+                        </div>
+                        <div class="arrowTime"></div>
+                        <div class="tTime">
+                            <span></span>
+                            <div class="Timezone"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day" id="tu">
+                    <div class="dayWatch">
+                        <span>TUE</span>
+                        <div class="dayEach">00</div>
+                    </div>
+                    <div class="bookmark"></div>
+                    <div class="game">
+                        <span>GAME</span>
+                    </div>
+                    <div class="dottedLine"></div>
+                    <div class="gameInfo">GAMEINFO GAMEINFO</div>
+                    <div class="time">
+                        <div class="1Time">
+                            <span></span>
+                            <div class="Timezone"></div>
+                        </div>
+                        <div class="arrowTime"></div>
+                        <div class="2Time">
+                            <span></span>
+                            <div class="Timezone"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day" id="we">
+                    <div class="dayWatch">
+                        <span>WED</span>
+                        <div class="dayEach">00</div>
+                    </div>
+                    <div class="bookmark"></div>
+                    <div class="game">
+                        <span>GAME</span>
+                    </div>
+                    <div class="dottedLine"></div>
+                    <div class="gameInfo">GAMEINFO GAMEINFO</div>
+                    <div class="time">
+                        <div class="1Time">
+                            <span></span>
+                            <div class="Timezone"></div>
+                        </div>
+                        <div class="arrowTime"></div>
+                        <div class="2Time">
+                            <span></span>
+                            <div class="Timezone"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day" id="th">
+                    <div class="dayWatch">
+                        <span>THU</span>
+                        <div class="dayEach">00</div>
+                    </div>
+                    <div class="bookmark"></div>
+                    <div class="game">
+                        <span>GAME</span>
+                    </div>
+                    <div class="dottedLine"></div>
+                    <div class="gameInfo">GAMEINFO GAMEINFO</div>
+                    <div class="time">
+                        <div class="1Time">
+                            <span></span>
+                            <div class="Timezone"></div>
+                        </div>
+                        <div class="arrowTime"></div>
+                        <div class="2Time">
+                            <span></span>
+                            <div class="Timezone"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day" id="fr">
+                    <div class="dayWatch">
+                        <span>FRI</span>
+                        <div class="dayEach">00</div>
+                    </div>
+                    <div class="bookmark"></div>
+                    <div class="game">
+                        <span>GAME</span>
+                    </div>
+                    <div class="dottedLine"></div>
+                    <div class="gameInfo">GAMEINFO GAMEINFO</div>
+                    <div class="time">
+                        <div class="1Time">
+                            <span></span>
+                            <div class="Timezone"></div>
+                        </div>
+                        <div class="arrowTime"></div>
+                        <div class="2Time">
+                            <span></span>
+                            <div class="Timezone"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day" id="sa">
+                    <div class="dayWatch">
+                        <span>SAT</span>
+                        <div class="dayEach">00</div>
+                    </div>
+                    <div class="bookmark"></div>
+                    <div class="game">
+                        <span>GAME</span>
+                    </div>
+                    <div class="dottedLine"></div>
+                    <div class="gameInfo">GAMEINFO GAMEINFO</div>
+                    <div class="time">
+                        <div class="1Time">
+                            <span></span>
+                            <div class="Timezone"></div>
+                        </div>
+                        <div class="arrowTime"></div>
+                        <div class="2Time">
+                            <span></span>
+                            <div class="Timezone"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day" id="su">
+                    <div class="dayWatch">
+                        <span>SUN</span>
+                        <div class="dayEach">00</div>
+                    </div>
+                    <div class="bookmark"></div>
+                    <div class="game">
+                        <span>GAME</span>
+                    </div>
+                    <div class="dottedLine"></div>
+                    <div class="gameInfo">GAMEINFO GAMEINFO</div>
+                    <div class="time">
+                        <div class="1Time">
+                            <span></span>
+                            <div class="Timezone"></div>
+                        </div>
+                        <div class="arrowTime"></div>
+                        <div class="2Time">
+                            <span></span>
+                            <div class="Timezone"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="art"></div>
+        </main>
+
+        <div id="art"></div>
+
+    </body>
 </html>
