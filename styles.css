@@ -1,6 +1,6 @@
 * {
-    border-width: 0.4vh;
-    font-size: calc((40vh)/20);
+    border-width: 0.4svh;
+    font-size: calc((40svh)/20);
     font-family: "Dongle", sans-serif;
     font-weight: 400;
     font-style: normal;
@@ -14,128 +14,128 @@ body {
 
 #tab {
     background-color: #FEB7D5;
-    width: 40vh;
-    max-width: calc(100vw - 25vh);
-    height: calc((15vh * 0.4) + 0.4vh);
+    width: 40svh;
+    max-width: calc(100vw - 25svh);
+    height: calc((15svh * 0.4) + 0.4svh);
     box-sizing: border-box;
     position: absolute;
     border-style: solid;
     border-bottom-style: none;
     border-color: #3D1B29;
-    border-radius: 3vh 3vh 0 0;
-    top: 5vh;
-    left: 5vh;
+    border-radius: 3svh 3svh 0 0;
+    top: 5svh;
+    left: 5svh;
     z-index:99999;
 }
 
 #tab h1 {
     font-family: "Mozilla Headline", sans-serif;
-    font-size: calc((40vh)/10);
+    font-size: calc((40svh)/10);
     color: #3D1B29;
-    margin: 1.5vh 0 0 3vh;
+    margin: 1.5svh 0 0 3svh;
 }
 
 #closeButton {
-    height: calc((15vh * 0.39) - 1.5vh);
-    width: calc((15vh * 0.39) - 1.5vh);
+    height: calc((15svh * 0.39) - 1.5svh);
+    width: calc((15svh * 0.39) - 1.5svh);
     background-image: url(src/closeButton.svg);
     position: absolute;
-    top: 1.5vh;
-    right: 2vh;
+    top: 1.5svh;
+    right: 2svh;
 }
 
 #browser {
     background-color: #FEB7D5;
-    width: calc(100vw - 10vh);
-    height: calc(15vh * 0.6);
+    width: calc(100vw - 10svh);
+    height: calc(15svh * 0.6);
     box-sizing: border-box;
     position: absolute;
     border-style: solid;
     border-color: #3D1B29;
-    border-radius: 0 3vh 0 0;
-    top: calc(5vh + (15vh * 0.4));
-    left: 5vh;
+    border-radius: 0 3svh 0 0;
+    top: calc(5svh + (15svh * 0.4));
+    left: 5svh;
     z-index:9999;
     display: flex;
-    padding-left: 1.3vh;
+    padding-left: 1.3svh;
 }
 
 #leftArrow {
-    height: calc((15vh * 0.39) - 1.5vh);
-    width: calc((15vh * 0.39) - 1.5vh);
+    height: calc((15svh * 0.39) - 1.5svh);
+    width: calc((15svh * 0.39) - 1.5svh);
     background-image: url(src/leftArrow.svg);
-    margin: auto 0 auto 1vh;
+    margin: auto 0 auto 1svh;
 }
 
 #rightArrow {
-    height: calc((15vh * 0.39) - 1.5vh);
-    width: calc((15vh * 0.39) - 1.5vh);
+    height: calc((15svh * 0.39) - 1.5svh);
+    width: calc((15svh * 0.39) - 1.5svh);
     background-image: url(src/rightArrow.svg);
-    margin: auto 0 auto 0.5vh;
+    margin: auto 0 auto 0.5svh;
 }
 
 #reload {
-    height: calc((15vh * 0.39) - 1.5vh);
-    width: calc((15vh * 0.39) - 1.5vh);
+    height: calc((15svh * 0.39) - 1.5svh);
+    width: calc((15svh * 0.39) - 1.5svh);
     background-image: url(src/reload.svg);
-    margin: auto 0 auto 1vh;
+    margin: auto 0 auto 1svh;
 }
 
 .linkbar {
     background-color: #FCF6F6;
-    height: calc((15vh * 0.39) - 1.5vh);
+    height: calc((15svh * 0.39) - 1.5svh);
     width: fit-content;
-    margin: auto 0 auto 1vh;
+    margin: auto 0 auto 1svh;
     border-style: solid;
     border-color: #3D1B29;
-    border-radius: 30vh;
-    line-height: calc((15vh * 0.39) - 1.5vh);
+    border-radius: 30svh;
+    line-height: calc((15svh * 0.39) - 1.5svh);
     display: flex;
 }
 
 .linkbar a {
     color: inherit;
     text-decoration: none;
-    padding-top: 0.05vh;
-    margin-right: 1.5vh;
+    padding-top: 0.05svh;
+    margin-right: 1.5svh;
 }
 
 .logo {
-    height: calc((40vh)/20);
-    width: calc((40vh)/20);
+    height: calc((40svh)/20);
+    width: calc((40svh)/20);
     justify-self: center;
-    margin-top: 1.1vh;
-    margin-left: 1.2vh;
-    margin-right: 0.6vh;
+    margin-top: 1.1svh;
+    margin-left: 1.2svh;
+    margin-right: 0.6svh;
 }
 
 main {
     background: #FFE6EF;
     background: linear-gradient(180deg, #FFE6EF 0%, #FEB7D5 100%);
-    width: calc(100vw - 10vh);
-    height: calc(70vh + (15vh * 0.4));
+    width: calc(100vw - 10svh);
+    height: calc(70svh + (15svh * 0.4));
     box-sizing: border-box;
     position: absolute;
     border-style: solid;
-    border-radius: 0vh 0vh 3vh 3vh;
-    top: calc(13.5vh + (15vh * 0.4));
-    left: 5vh;
+    border-radius: 0svh 0svh 3svh 3svh;
+    top: calc(13.5svh + (15svh * 0.4));
+    left: 5svh;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(1, 1fr);
-    gap: 5vh;
-    padding: 3vh;
+    gap: 5svh;
+    padding: 3svh;
 } 
 
 .dots {
     position: fixed;
-    width: calc(100vw - 10.4vh);
-    height: calc(69vh + (15vh * 0.4));
-    border-radius: 0vh 0vh 3vh 3vh;
-    top: calc(13.5vh + (15vh * 0.4));
-    left: 5vh;
+    width: calc(100vw - 10.4svh);
+    height: calc(69svh + (15svh * 0.4));
+    border-radius: 0svh 0svh 3svh 3svh;
+    top: calc(13.5svh + (15svh * 0.4));
+    left: 5svh;
     background-image: url(src/dot.svg);
-    background-size: 2vh;
+    background-size: 2svh;
 }
 
 .container {
@@ -143,7 +143,7 @@ main {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
     grid-template-rows: repeat(5, 1fr);
-    gap: 2vh;
+    gap: 2svh;
 }
 
 .art { 
@@ -155,8 +155,8 @@ main {
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
-    outline: solid #FCF6F6 0.4vh;
-    border-radius: 3vh;
+    outline: solid #FCF6F6 0.4svh;
+    border-radius: 3svh;
 }
 
 .week {
@@ -165,7 +165,7 @@ main {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(3, 1fr);
-    gap: 8px;
+    gap: 1vh;
 }
 
 .week span{
@@ -178,8 +178,8 @@ main {
     border-style: solid;
     border-color: #3D1B29;
     background-color: #FCF6F6;
-    outline: solid #FCF6F6 0.4vh;
-    border-radius: 3vh;
+    outline: solid #FCF6F6 0.4svh;
+    border-radius: 3svh;
 }
 
 .day {
@@ -187,13 +187,13 @@ main {
     border-style: solid;
     border-color: #3D1B29;
     background-color: #FCF6F6;
-    outline: solid #FCF6F6 0.4vh;
-    border-radius: 3vh;
+    outline: solid #FCF6F6 0.4svh;
+    border-radius: 3svh;
     background-image: url(src/star.svg);
     background-repeat: no-repeat;
     background-position: center;
-    background-size: 17vh;
-    padding: 0 0 0 0.6vh;
+    background-size: 17svh;
+    padding: 0 0 0 0.6svh;
 }
 
 .week .day {
@@ -259,43 +259,43 @@ main {
 .bookmark {
     position: relative;
     margin-left: auto;
-    margin-right: 2.1vh;
-    margin-bottom: 1vh;
-    top: 0vh;
-    width: 4vh;
-    height: 4vh;
+    margin-right: 2.1svh;
+    margin-bottom: 1svh;
+    top: 0svh;
+    width: 4svh;
+    height: 4svh;
     background-image: url(src/bookmark.svg);
 }
 
 .dayWatch {
-    border-radius: 999vh;
-    padding: 0.3vh;
+    border-radius: 999svh;
+    padding: 0.3svh;
     display: flex;
     position: absolute;
-    margin-left: 1vh;
-    margin-top: 1vh;
+    margin-left: 1svh;
+    margin-top: 1svh;
     color: #FEB7D5;
     background-color: #3D1B29;
 }
 
 
 .dayWatch span {
-    padding-left: 0.7vh;
-    padding-right: 0.7vh;
-    padding-top: 0.4vh;
-    font-size: 2.1vh;
-    margin: 0.2vh;
-    line-height: 1.3vh;
+    padding-left: 0.7svh;
+    padding-right: 0.7svh;
+    padding-top: 0.4svh;
+    font-size: 2.1svh;
+    margin: 0.2svh;
+    line-height: 1.3svh;
 }
 
 .dayEach {
-    padding-left: 0.7vh;
-    padding-right: 0.7vh;
-    padding-top: 0.5vh;
-    border-radius: 999vh;
-    font-size: 2vh;
+    padding-left: 0.7svh;
+    padding-right: 0.7svh;
+    padding-top: 0.5svh;
+    border-radius: 999svh;
+    font-size: 2svh;
     color: #3D1B29;
     background-color: #FEB7D5;
-    padding-top: 0.6vh;
-    line-height: 1.3vh;
+    padding-top: 0.6svh;
+    line-height: 1.3svh;
 }
