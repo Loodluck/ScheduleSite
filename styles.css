@@ -299,3 +299,22 @@ main {
     padding-top: 0.6svh;
     line-height: 1.3svh;
 }
+
+@media only screen and (max-aspect-ratio: 2/2) {  
+
+    main {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(3, 1fr);
+    }
+    
+    .container {
+        grid-column: 1;
+        grid-row: span 2 / span 2;
+    }
+
+    .art { 
+        grid-row-start: 3;
+        grid-column-start: 1;
+    }
+    
+}
