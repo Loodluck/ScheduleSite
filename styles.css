@@ -136,6 +136,7 @@ main {
     left: 5svh;
     background-image: url(src/dot.svg);
     background-size: 2svh;
+    background-position: center;
 }
 
 .container {
@@ -300,21 +301,95 @@ main {
     line-height: 1.3svh;
 }
 
-@media only screen and (max-aspect-ratio: 2/2) {  
+.game span {
+    font-size: 5svh;
+    font-weight: 600;
+    color: #3D1B29;
+    line-height: 3svh;
+    margin-top: auto;
+}
+
+.game {
+    width: calc(100% - 3svh);
+    margin: 1svh;
+    margin-bottom: 0.1svh;
+    height: 6svh;
+    padding-top: 2svh;
+    display: flex;
+    justify-content: bottom;
+}
+
+#mo .game {
+    width: calc(100% - 3svh);
+    margin: 1svh;
+    padding: 0;
+    margin-top: 0;
+    margin-bottom: 0.1svh;
+    height: 3svh;
+}
+
+#mo .dottedLine {
+    display:none
+}
+
+.dottedLine {
+    width: calc(100% - 3svh);
+    margin: 1svh;
+    height: 1svh;
+    margin-top: 0.2svh;
+    padding-top: 0.4svh;
+    background-image: url(src/line.svg);
+    background-repeat: repeat-x;
+    background-size: 2svh;
+}
+
+.gameInfo {
+    margin-top: none;
+    width: calc(100% - 3svh);
+    margin-left: 1svh;
+    margin-right: 1svh;
+    font-size: 2.5svh;
+    margin-bottom: 1.5svh;
+}
+
+
+@media only screen and (max-aspect-ratio: 3/2) {  
 
     main {
         grid-template-columns: 1fr;
-        grid-template-rows: repeat(3, 1fr);
+        grid-template-rows: 1fr;
     }
     
     .container {
         grid-column: 1;
-        grid-row: span 2 / span 2;
+        grid-row: 1;
     }
 
     .art { 
-        grid-row-start: 3;
-        grid-column-start: 1;
+        display: none;
+    }
+    
+}
+
+@media only screen and (max-aspect-ratio: 2/2) {  
+
+    body {
+        background-color: aqua;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr;
+    }
+    
+    .container {
+        object-fit: contain;
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .art { 
+        display: none;
     }
     
 }
